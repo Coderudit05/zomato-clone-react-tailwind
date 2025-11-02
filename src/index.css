@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap');
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 8s ease-in-out infinite 1s;
+}
+
+.animate-float-slow {
+  animation: float 10s ease-in-out infinite 2s;
+}
+
+/* Optional: Add pink background lines as an SVG background */
+body {
+  background-image: url('/images/curvy-lines.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
